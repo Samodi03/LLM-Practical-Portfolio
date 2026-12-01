@@ -1,2 +1,2 @@
-# LLM-Practical-Portfolio
+# LLM Practical Portfolio
 Practical Portfolio for LLMs
